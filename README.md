@@ -147,6 +147,8 @@ Covers economic, social, political, environmental, military, and cultural metric
 - [Polity Project](https://www.systemicpeace.org/polityproject.html) — Autocracy/democracy score –10 to +10.
 - [Bertelsmann Transformation Index (BTI)](https://bti-project.org/) — Political and economic transformation.
 - [Human Freedom Index (Cato/Fraser)](https://www.cato.org/human-freedom-index) — Personal + economic freedoms.
+- [Global Liberty Index](https://mycroftroark.github.io/global-liberty-index/) — Individual liberty across 184 jurisdictions with adjustable weights. Metrics: economic freedom, personal freedom, expression, immigration, youth rights.
+- [Youth Rights Index](https://mycroftroark.github.io/youth-rights-index/) — Legal autonomy of young people across 184 jurisdictions. Metrics: 24 legal facets and eight core inputs covering work, education, civil capacity and voting.
 - [CIVICUS Monitor](https://monitor.civicus.org/) — Civil society freedom (open/narrowed/obstructed/repressed/closed).
 - [Amnesty International Reports](https://www.amnesty.org/en/countries/) — Human rights country profiles.
 - [Human Rights Watch World Report](https://www.hrw.org/world-report) — Human rights violations.
