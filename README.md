@@ -50,6 +50,7 @@ Covers economic, social, political, environmental, military, and cultural metric
 - [IMF Data](https://www.imf.org/en/Data) — IMF portal. Metrics: WEO forecasts, balance of payments, government debt, reserves, exchange rates.
 - [Eurostat](https://ec.europa.eu/eurostat) — EU statistics. Metrics: economy, social statistics, agriculture, transport, environment across EU.
 - [CIA World Factbook](https://www.cia.gov/the-world-factbook/) — Country profiles. Metrics: geography, demography, economy, government, military, communications.
+- [Diplomatica Factbook](https://diplomatica.io/) — Free successor to the CIA World Factbook (closed February 2026), with a source and year on every figure. Metrics: geography, demography, economy, energy, government, military, communications.
 - [Nationmaster](https://www.nationmaster.com/) — Country comparison across thousands of indicators.
 - [Wikipedia: Lists by country](https://en.wikipedia.org/wiki/Lists_of_countries_and_territories) — Aggregated lists.
 - [Indexmundi](https://www.indexmundi.com/) — Charts and rankings across many indicators.
